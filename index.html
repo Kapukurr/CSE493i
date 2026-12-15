@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CSE 493i: Human-AI Interaction, Winter 2027</title>
+  <meta name="description" content="Syllabus, schedule, policies and staff for CSE 493i, an upper-division course at the University of Washington on designing AI systems that work for people.">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161615" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="CSE 493i: Human-AI Interaction, Winter 2027">
+  <meta property="og:description" content="Syllabus, schedule, policies and staff for CSE 493i at the University of Washington.">
+  <meta property="og:type" content="website">
+  <!-- <link rel="canonical" href="..."> once the course URL is known -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__bar">
+      <a class="course-id" href="#overview">
+        <span class="course-id__code">CSE 493i</span>
+        <span class="course-id__name">Human-AI Interaction</span>
+        <span class="course-id__term">Winter 2027</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar-panel">Menu</button>
+    </div>
+
+    <div class="sidebar__panel" id="sidebar-panel">
+      <nav aria-label="Course sections">
+        <ul class="nav-list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#staff">Staff</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li>
+            <a href="#policies">Policies</a>
+            <ul class="nav-sub" aria-label="Policies sections">
+              <li><a href="#grading">Grading</a></li>
+              <li><a href="#readings">Reading responses</a></li>
+              <li><a href="#participation">Participation</a></li>
+              <li><a href="#attendance">Attendance</a></li>
+              <li><a href="#devices">Device policy</a></li>
+            </ul>
+          </li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
+      </nav>
+
+      <dl class="sidebar__meta">
+        <div>
+          <dt>Lectures</dt>
+          <dd><span class="data">Tue &amp; Thu, 10:00–11:20</span></dd>
+          <dd><a href="https://www.washington.edu/maps/#!/oug">Odegaard Library</a>, <span class="data">OUG 141</span></dd>
+        </div>
+        <div>
+          <dt>Office hours</dt>
+          <dd><span class="data">Wed, 2:00–3:00 pm</span></dd>
+          <dd><span class="data">CSE 594</span></dd>
+        </div>
+      </dl>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <div class="content">
+
+      <!-- ===== Overview ===== -->
+      <section id="overview" class="first" aria-labelledby="overview-h">
+        <p class="eyebrow">CSE 493i · Winter 2027</p>
+        <h1 id="overview-h">Human-AI Interaction</h1>
+
+        <h2 id="description">Course description</h2>
+        <p>This course provides an introduction to designing and evaluating AI systems that work well for people and society. Topics will include: the history of human-AI interaction, human cognition and decision-making, human-centered design and prototyping, agency and initiative, human-AI collaboration, ethics, fairness and bias, explainability and trust, evaluation methods, and the unique challenges posed by large language models and agentic AI.</p>
+        <p>Students will apply user-centered design methods to design and prototype interactive systems powered by AI, develop hands-on experience evaluating their usability and societal impact, and engage with questions about how AI should be built and governed.</p>
+
+        <h2 id="objectives">Learning objectives</h2>
+        <div class="objectives">
+
+        <div class="objective">
+          <h3><span class="objective__num">1</span> Foundational knowledge in human-AI interaction</h3>
+          <ul>
+            <li>Explain the history of AI and human-AI interaction, from AI to generative AI to agentic AI.</li>
+            <li>Describe the components of common AI systems (classifiers, recommenders, LLMs, agents), how their behavior differs from traditional software for users, and where and why they may fail.</li>
+            <li>Distinguish approaches to explainability (local vs. global, post-hoc vs. by-design) and judge their fit for different users and contexts.</li>
+            <li>Evaluate a conversational or agentic system against published guidelines (Microsoft HAX Toolkit, Google PAIR Guidebook) and propose evidence-based improvements.</li>
+          </ul>
+        </div>
+
+        <div class="objective">
+          <h3><span class="objective__num">2</span> The role of human cognition in human-AI interaction</h3>
+          <ul>
+            <li>Describe how users form mental models of AI and how those models shape trust, reliance and behavior.</li>
+            <li>Explain core concepts in human cognition (attention, mental models, decision-making, trust, agency) and how they constrain or enable human-AI interaction.</li>
+            <li>Analyze how AI tools affect skill development, agency, autonomy, and cognitive labor. For example, assess whether a system supports calibrated reliance, and redesign it to correct over- or underreliance.</li>
+            <li>Articulate trade-offs between automation and human control, and justify the right level of AI initiative for a context.</li>
+          </ul>
+        </div>
+
+        <div class="objective">
+          <h3><span class="objective__num">3</span> Design of human-AI systems</h3>
+          <ul>
+            <li>Apply user-centered design methods (needfinding, prototyping, evaluation) to interactive systems with AI components.</li>
+            <li>Build a prototype of an AI-powered system that addresses a clearly defined human need.</li>
+            <li>Plan and run a user study of your system.</li>
+            <li>Analyze qualitative and quantitative study data to draw valid conclusions about usability, trust or task performance.</li>
+          </ul>
+        </div>
+
+        <div class="objective">
+          <h3><span class="objective__num">4</span> Ethics, fairness and societal impact</h3>
+          <ul>
+            <li>Identify sources of bias across the data pipeline (collection, labeling, modeling, deployment) and propose mitigations at each stage.</li>
+            <li>Anticipate the societal implications of a given AI system.</li>
+            <li>Recognize and amplify stakeholders whose needs and values may be overlooked.</li>
+            <li>Take a well-argued stand on the ethics of AI and its impact on society.</li>
+            <li>Explain the role humans and the environment play in AI construction pipelines.</li>
+          </ul>
+        </div>
+        </div>
+      </section>
+
+      <!-- ===== Staff ===== -->
+      <section id="staff" aria-labelledby="staff-h">
+        <h2 id="staff-h">Teaching staff</h2>
+        <ul class="staff">
+          <li><img class="staff__photo" src="images/katharina-reinecke.jpg" alt="" width="96" height="96" loading="lazy"><a href="https://homes.cs.washington.edu/~reinecke/">Katharina Reinecke</a><span class="role">Instructor</span></li>
+          <li><img class="staff__photo" src="images/katelyn-mei.jpg" alt="" width="96" height="96" loading="lazy"><a href="https://www.katelynmei.com/">Katelyn Mei</a><span class="role">Teaching assistant</span></li>
+          <li><img class="staff__photo" src="images/vidya-srinivas.jpg" alt="" width="96" height="96" loading="lazy"><a href="https://vysri.github.io/">Vidya Srinivas</a><span class="role">Teaching assistant</span></li>
+        </ul>
+        <p>Office hours are Wednesdays, <span class="data">2–3 pm</span> in <span class="data">CSE 594</span>. For questions, post on Ed.</p>
+      </section>
+
+
+      <!-- ===== Policies ===== -->
+      <section id="policies" aria-labelledby="policies-h">
+        <h2 id="policies-h">Policies</h2>
+
+        <h3 id="grading">Grading</h3>
+        <p>There is no final exam. Grades are based on the following:</p>
+        <table class="weights">
+          <caption class="visually-hidden">Grade breakdown</caption>
+          <thead class="visually-hidden"><tr><th scope="col">Component</th><th scope="col">Weight</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Group assignments</th><td class="num">40%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA1</span> Team formation and topic</th><td class="num">2%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA2</span> Project proposals (two distinct proposals)</th><td class="num">8%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA3</span> Revised proposal and sketches</th><td class="num">6%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA4</span> Paper prototype</th><td class="num">8%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA5</span> User test results and analysis</th><td class="num">8%</td></tr>
+            <tr class="sub"><th scope="row"><span class="data">GA6</span> Prototype and pitch</th><td class="num">8%</td></tr>
+            <tr><th scope="row">Individual assignments <span class="note">five, <span class="data">5%</span> each</span></th><td class="num">30%</td></tr>
+            <tr><th scope="row">Reading responses <span class="note"><span class="data">9</span>, about <span class="data">1.7%</span> each</span></th><td class="num">15%</td></tr>
+            <tr><th scope="row">Attendance and participation</th><td class="num">15%</td></tr>
+          </tbody>
+        </table>
+        <p>Individual assignments are usually due Sunday night. <span class="data">GA1</span>–<span class="data">GA5</span> are due Thursday night; <span class="data">GA6</span> is due Tuesday night, <time datetime="2027-03-09">March 9</time>. Check the <a href="schedule.html">schedule</a> for any changes.</p>
+
+        <h3 id="readings">Reading responses</h3>
+        <p>Before each Tuesday lecture (except the first week), read the assigned articles and upload your reading response online. All readings are discussed in small groups in class, so read the paper well in advance.</p>
+        <p>You are encouraged to alternate between using AI to understand and discuss the readings, and reading them fully by yourself. (<a href="https://www.jstor.org/stable/26018148">Reading on paper has been repeatedly found to result in better comprehension and recall</a> compared to reading on screens.) Accordingly, there are two options for the format of a reading response:</p>
+        <ul>
+          <li>A sentence stating how you read the paper (printed, on a tablet, reader, laptop, etc.) and <span class="data">2–3</span> key insights you took away from the reading, <strong>or</strong></li>
+          <li>a transcript of your discussion of the paper with an AI.</li>
+        </ul>
+        <p>Reading responses make up <span class="data">15%</span> of your final grade, with <span class="data">9</span> submissions in total (about <span class="data">1.7%</span> each). They are graded on completion and good faith, not on whether your insights are “right.”</p>
+        <details class="rubric">
+          <summary>Reading response rubric</summary>
+        <div class="table-wrap">
+          <table class="grid-table">
+            <caption class="visually-hidden">Reading response scoring</caption>
+            <thead><tr><th scope="col" class="score">Points</th><th scope="col">Credit</th><th scope="col">Criteria</th></tr></thead>
+            <tbody>
+              <tr><td class="score">2</td><th scope="row">Full</th><td>Submitted before the Tuesday lecture and shows real engagement: insights specific to the paper, or an AI discussion that goes beyond asking for a summary.</td></tr>
+              <tr><td class="score">1</td><th scope="row">Partial</th><td>Late, very brief or generic.</td></tr>
+              <tr><td class="score">0</td><th scope="row">None</th><td>Missing.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        </details>
+
+        <h3 id="participation">Participation</h3>
+        <p>Participation is graded on a <span class="data">0</span> to <span class="data">10</span> point scale using the following criteria:</p>
+        <ul>
+          <li>Contribute to class-wide discussions and teacher questions.</li>
+          <li>Engage in in-class activities.</li>
+          <li>Pay attention and take notes on paper (see the device policy below).</li>
+          <li>Listen and respect. Make room for quieter voices, engage with other people’s ideas.</li>
+          <li>Contribute to, and engage in, your group’s project and related activities in class.</li>
+        </ul>
+        <details class="rubric">
+          <summary>Participation rubric</summary>
+        <div class="table-wrap">
+          <table class="grid-table">
+            <caption class="visually-hidden">Participation scores</caption>
+            <thead><tr><th scope="col" class="score">Score</th><th scope="col">Level</th><th scope="col">Description</th></tr></thead>
+            <tbody>
+              <tr><td class="score">10</td><th scope="row">Excellent</th><td>Regularly contributes to class discussions and answers questions thoughtfully. Fully engaged in every activity. Attentive and uses devices only for activities or with permission. Actively makes room for others and builds on their ideas.</td></tr>
+              <tr><td class="score">8</td><th scope="row">Good</th><td>Contributes often and engages well in activities. Attentive and follows the device policy. Respectful and listens well.</td></tr>
+              <tr><td class="score">6</td><th scope="row">Satisfactory</th><td>Contributes occasionally. Takes part in activities but without much initiative. Generally attentive. Respectful but rarely engages with others’ ideas.</td></tr>
+              <tr><td class="score">4</td><th scope="row">Minimal</th><td>Rarely contributes. Engages in activities only partly. Often distracted or uses devices without permission. Sometimes dominates or ignores others.</td></tr>
+              <tr><td class="score">2</td><th scope="row">Poor</th><td>Present but disengaged. Passively takes part in activities. Repeatedly ignores the device policy or is dismissive of others.</td></tr>
+              <tr><td class="score">0</td><th scope="row"><span aria-hidden="true">—</span><span class="visually-hidden">No label</span></th><td>Present but disengaged, disruptive to the class.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Odd scores (<span class="data">9, 7, 5, 3, 1</span>) are for students who fall between two scores.</p>
+        </details>
+
+        <h3 id="attendance">Attendance</h3>
+        <ul>
+          <li>Attend the lecture in person and be on time.</li>
+          <li>You may miss three lectures, no questions asked.</li>
+          <li>Email us if you have a medical or family emergency that requires you to miss more than three lectures.</li>
+        </ul>
+
+        <h3 id="devices">Device policy</h3>
+        <p>Take notes on paper. No laptops or other devices unless we’re doing an activity that requires them. Ask for my permission if you have to use a laptop or tablet to take notes. Why? I know it seems antiquated, but before you judge me, <a href="https://www.gse.harvard.edu/ideas/usable-knowledge/17/08/note-taking-low-tech-often-best">read about the research on note-taking</a>.</p>
+      </section>
+
+      <!-- ===== Resources ===== -->
+      <section id="resources" aria-labelledby="resources-h">
+        <h2 id="resources-h">Resources</h2>
+        <h3>Design guidelines used in the course</h3>
+        <ul class="link-list">
+          <li><a href="https://www.microsoft.com/en-us/haxtoolkit/">Microsoft HAX Toolkit</a></li>
+          <li><a href="https://pair.withgoogle.com/guidebook/">Google PAIR Guidebook</a></li>
+        </ul>
+        <h3>Course tools</h3>
+        <ul class="link-list">
+          <li><a href="schedule.html">Weekly schedule, readings and due dates</a></li>
+          <li>Ed discussion board, for all course questions (link to come)</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>CSE 493i: Human-AI Interaction · University of Washington · Winter 2027</p>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

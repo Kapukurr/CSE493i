@@ -1,0 +1,11 @@
+# Agent and design-skill tooling
+.agents/
+.claude/
+.taste-skill/
+
+# Markdown source and notes
+*.md
+
+# Design checker output and skills installer record
+shots/
+skills-lock.json
