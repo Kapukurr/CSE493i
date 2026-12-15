@@ -164,7 +164,6 @@ time,
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 700;
-  box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .sidebar__meta {
